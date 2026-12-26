@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body style="background:#030407;color:#f5f7ff;font-family:sans-serif;padding:24px;">
+  <h2>xfvizzy PNG Icon &amp; Cover Generator</h2>
+  <button id="go" style="padding:12px 22px;border-radius:99px;border:none;background:#d4ff24;color:#030407;font-weight:800;cursor:pointer;">Download All 4 PNGs</button>
+  <script>
+    function dl(canvas, name) {
+      const a = document.createElement('a');
+      a.download = name;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+    }
+    function makeIcon(size) {
+      const c = document.createElement('canvas'); c.width = c.height = size;
+      const g = c.getContext('2d');
+      const r = g.createRadialGradient(size*0.75, size*0.22, size*0.05, size*0.5, size*0.5, size*0.78);
+      r.addColorStop(0, '#1558C9'); r.addColorStop(0.65, '#070D1D'); r.addColorStop(1, '#030407');
+      g.fillStyle = r; g.fillRect(0, 0, size, size);
+      g.strokeStyle = '#1558C9'; g.lineWidth = size * 0.03;
+      g.strokeRect(size*0.06, size*0.06, size*0.88, size*0.88);
+      g.fillStyle = '#D4FF24'; g.font = `900 ${Math.round(size*0.56)}px sans-serif`;
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText('X', size/2, size*0.53);
+      return c;
+    }
+    function makeCover(w, h, subtitle) {
+      const c = document.createElement('canvas'); c.width = w; c.height = h;
+      const g = c.getContext('2d');
+      const r = g.createRadialGradient(w*0.85, h*0.2, 40, w*0.5, h*0.5, Math.max(w, h)*0.8);
+      r.addColorStop(0, '#1558C9'); r.addColorStop(0.55, '#070D1D'); r.addColorStop(1, '#030407');
+      g.fillStyle = r; g.fillRect(0, 0, w, h);
+      g.fillStyle = '#D4FF24'; g.font = `italic 800 ${Math.round(Math.min(w,h)*0.14)}px Georgia, serif`;
+      g.textAlign = 'center'; g.fillText('xfvizzy', w/2, h*0.44);
+      g.fillStyle = '#f5f7ff'; g.font = `600 ${Math.round(Math.min(w,h)*0.045)}px sans-serif`;
+      g.fillText(subtitle, w/2, h*0.54);
+      g.fillStyle = '#93a4c8'; g.font = `500 ${Math.round(Math.min(w,h)*0.032)}px sans-serif`;
+      g.fillText('Jan 4, 2027 - Dec 31, 2028  |  Offline-First + GitHub Sync', w/2, h*0.61);
+      return c;
+    }
+    document.getElementById('go').onclick = () => {
+      dl(makeIcon(192), 'icon-192.png');
+      setTimeout(() => dl(makeIcon(512), 'icon-512.png'), 250);
+      setTimeout(() => dl(makeCover(1280, 720, 'GATE EC AIR <100 & Systems Study OS'), 'cover-wide.png'), 500);
+      setTimeout(() => dl(makeCover(540, 960, 'GATE EC Study OS'), 'cover-narrow.png'), 750);
+    };
+  </script>
+</body>
+</html>

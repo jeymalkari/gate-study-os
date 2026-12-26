@@ -1,0 +1,306 @@
+/* ==========================================================================
+   GATE Study OS — Exact Reference Palettes + Studio Themes
+   ========================================================================== */
+
+:root,
+[data-theme="midnight-cobalt"] {
+  /* EXACT DARK PALETTE: Midnight Black #030407 + Electric Cobalt #1558C9 + Acid Lime #D4FF24 */
+  --bg: #030407;
+  --bg-ambient:
+    radial-gradient(680px 440px at 88% 18%, rgba(21, 88, 201, 0.42), transparent 62%),
+    radial-gradient(540px 360px at 12% 85%, rgba(21, 88, 201, 0.24), transparent 60%),
+    radial-gradient(380px 240px at 78% 12%, rgba(212, 255, 36, 0.10), transparent 58%);
+
+  --surface: rgba(7, 11, 22, 0.84);
+  --surface-solid: #070b16;
+  --surface-2: rgba(21, 88, 201, 0.16);
+  --glass-blur: 18px;
+
+  --border: rgba(21, 88, 201, 0.34);
+  --border-strong: rgba(21, 88, 201, 0.68);
+  --text: #f5f7ff;
+  --text-muted: #93a4c8;
+
+  /* Acid Lime Primary Pill CTA (black ink) + Electric Cobalt Lighting */
+  --accent: #d4ff24;
+  --accent-hover: #e1ff66;
+  --accent-fg: #030407;
+  --accent-soft: rgba(212, 255, 36, 0.15);
+
+  --accent-2: #1558c9;
+  --accent-2-text: #8ab4ff;
+  --accent-2-soft: rgba(21, 88, 201, 0.28);
+
+  --accent-3: #d4ff24;
+  --accent-3-soft: rgba(212, 255, 36, 0.14);
+
+  --success: #d4ff24;
+  --success-fg: #030407;
+  --success-soft: rgba(212, 255, 36, 0.16);
+
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.16);
+
+  --danger: #fb7185;
+  --danger-soft: rgba(251, 113, 133, 0.18);
+
+  --purple: #8ab4ff;
+  --purple-soft: rgba(21, 88, 201, 0.30);
+
+  --grad-brand: linear-gradient(135deg, #1558c9 0%, #030407 55%, #d4ff24 100%);
+  --grad-bar: linear-gradient(90deg, #1558c9 0%, #3b82f6 55%, #d4ff24 100%);
+  --grad-success: linear-gradient(90deg, #1558c9 0%, #d4ff24 100%);
+  --grad-hero:
+    radial-gradient(520px 320px at 92% 40%, rgba(21, 88, 201, 0.45), transparent 65%),
+    radial-gradient(300px 220px at 84% 25%, rgba(212, 255, 36, 0.16), transparent 60%),
+    linear-gradient(135deg, #030407 0%, #070d1d 100%);
+
+  --hero-font: Georgia, "Times New Roman", serif;
+  --hero-style: italic;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 22px 52px rgba(0, 0, 0, 0.78);
+  --radius: 22px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+  --sidebar-w: 256px;
+}
+
+[data-theme="pastel-aurora"] {
+  /* EXACT LIGHT PALETTE: Powder Blue #8DB9F0 + Soft Lavender White #E9E8F8 + Warm Sunset Peach #F5B69E */
+  --bg: #8db9f0;
+  --bg-ambient:
+    radial-gradient(850px 520px at 12% 0%, #8db9f0 0%, transparent 62%),
+    radial-gradient(780px 540px at 94% 22%, #f5b69e 0%, transparent 60%),
+    radial-gradient(920px 600px at 45% 95%, #e9e8f8 0%, transparent 68%),
+    linear-gradient(145deg, #8db9f0 0%, #e9e8f8 48%, #f5b69e 100%);
+
+  --surface: rgba(233, 232, 248, 0.80);
+  --surface-solid: #e9e8f8;
+  --surface-2: rgba(255, 255, 255, 0.58);
+  --glass-blur: 20px;
+
+  --border: rgba(255, 255, 255, 0.72);
+  --border-strong: rgba(141, 185, 240, 0.85);
+  --text: #1b1f3b;
+  --text-muted: #4b5278;
+
+  /* Deep Indigo Pill CTA (matching Lunar Oasis mockup) + Exact Powder Blue & Sunset Peach */
+  --accent: #3d4070;
+  --accent-hover: #2d3059;
+  --accent-fg: #e9e8f8;
+  --accent-soft: #8db9f0;
+
+  --accent-2: #f5b69e;
+  --accent-2-text: #7c2d12;
+  --accent-2-soft: #f5b69e;
+
+  --accent-3: #8db9f0;
+  --accent-3-soft: rgba(141, 185, 240, 0.42);
+
+  --success: #2f5e24;
+  --success-fg: #ffffff;
+  --success-soft: rgba(141, 185, 240, 0.38);
+
+  --warn: #8c3416;
+  --warn-soft: #f5b69e;
+
+  --danger: #9f1239;
+  --danger-soft: rgba(245, 182, 158, 0.65);
+
+  --purple: #3d4070;
+  --purple-soft: rgba(233, 232, 248, 0.92);
+
+  --grad-brand: linear-gradient(135deg, #8db9f0 0%, #3d4070 55%, #f5b69e 100%);
+  --grad-bar: linear-gradient(90deg, #3d4070 0%, #8db9f0 55%, #f5b69e 100%);
+  --grad-success: linear-gradient(90deg, #3d4070 0%, #8db9f0 100%);
+  --grad-hero:
+    radial-gradient(520px 300px at 88% 75%, rgba(245, 182, 158, 0.78), transparent 62%),
+    radial-gradient(520px 300px at 15% 15%, rgba(141, 185, 240, 0.65), transparent 65%),
+    rgba(233, 232, 248, 0.84);
+
+  --hero-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  --hero-style: normal;
+  --shadow: 0 10px 30px rgba(45, 48, 89, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  --shadow-lg: 0 20px 44px rgba(45, 48, 89, 0.20);
+  --radius: 24px;
+  --radius-sm: 14px;
+  --radius-pill: 999px;
+}
+
+[data-theme="sunset-cobalt"] {
+  /* HYBRID DARK: Exact Midnight #030407 + Electric Cobalt #1558C9 + Sunset Peach #F5B69E + Acid Lime #D4FF24 */
+  --bg: #030407;
+  --bg-ambient:
+    radial-gradient(660px 420px at 10% 0%, rgba(21, 88, 201, 0.36), transparent 60%),
+    radial-gradient(640px 420px at 94% 15%, rgba(245, 182, 158, 0.22), transparent 60%),
+    radial-gradient(520px 320px at 50% 100%, rgba(233, 232, 248, 0.10), transparent 60%);
+  --surface: rgba(11, 14, 28, 0.86);
+  --surface-solid: #0b0e1c;
+  --surface-2: rgba(21, 88, 201, 0.18);
+  --glass-blur: 18px;
+  --border: rgba(245, 182, 158, 0.26);
+  --border-strong: rgba(21, 88, 201, 0.62);
+  --text: #f8fafc;
+  --text-muted: #a8b2d1;
+
+  --accent: #f5b69e;
+  --accent-hover: #facab7;
+  --accent-fg: #030407;
+  --accent-soft: rgba(245, 182, 158, 0.18);
+  --accent-2: #1558c9;
+  --accent-2-text: #8db9f0;
+  --accent-2-soft: rgba(21, 88, 201, 0.26);
+  --accent-3: #d4ff24;
+  --accent-3-soft: rgba(212, 255, 36, 0.16);
+
+  --success: #d4ff24;
+  --success-fg: #030407;
+  --success-soft: rgba(212, 255, 36, 0.16);
+  --warn: #f5b69e;
+  --warn-soft: rgba(245, 182, 158, 0.2);
+  --danger: #fb7185;
+  --danger-soft: rgba(251, 113, 133, 0.2);
+  --purple: #e9e8f8;
+  --purple-soft: rgba(233, 232, 248, 0.14);
+
+  --grad-brand: linear-gradient(135deg, #1558c9 0%, #f5b69e 60%, #d4ff24 100%);
+  --grad-bar: linear-gradient(90deg, #1558c9 0%, #8db9f0 45%, #f5b69e 100%);
+  --grad-success: linear-gradient(90deg, #1558c9 0%, #d4ff24 100%);
+  --grad-hero: linear-gradient(135deg, rgba(21, 88, 201, 0.30) 0%, #070a15 55%, rgba(245, 182, 158, 0.22) 100%);
+
+  --hero-font: Georgia, "Times New Roman", serif;
+  --hero-style: italic;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.52);
+  --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.72);
+  --radius: 22px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+}
+
+[data-theme="editorial-mist"] {
+  --bg: #f6f8fc;
+  --bg-ambient: radial-gradient(700px 300px at 90% 0%, rgba(141, 185, 240, 0.26), transparent 60%);
+  --surface: rgba(255, 255, 255, 0.94);
+  --surface-solid: #ffffff;
+  --surface-2: #edf2f8;
+  --glass-blur: 10px;
+  --border: #dde4ef;
+  --border-strong: #bfcbe0;
+  --text: #0f172a;
+  --text-muted: #526075;
+  --accent: #1558c9;
+  --accent-hover: #1045a1;
+  --accent-fg: #ffffff;
+  --accent-soft: #dbeafe;
+  --accent-2: #f5b69e;
+  --accent-2-text: #9a3412;
+  --accent-2-soft: #ffedd5;
+  --accent-3: #6d28d9;
+  --accent-3-soft: #ede9fe;
+  --success: #3f6212;
+  --success-fg: #ffffff;
+  --success-soft: #ecfccb;
+  --warn: #c2410c;
+  --warn-soft: #ffedd5;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --purple: #6d28d9;
+  --purple-soft: #ede9fe;
+  --grad-brand: linear-gradient(135deg, #1558c9 0%, #8db9f0 100%);
+  --grad-bar: linear-gradient(90deg, #1558c9 0%, #8db9f0 55%, #f5b69e 100%);
+  --grad-success: linear-gradient(90deg, #4d7c0f 0%, #65a30d 100%);
+  --grad-hero: linear-gradient(135deg, #ffffff 0%, #eef5ff 60%, #fff3ed 100%);
+  --hero-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  --hero-style: normal;
+  --shadow: 0 3px 12px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+  --radius: 18px;
+  --radius-sm: 11px;
+  --radius-pill: 999px;
+}
+
+[data-theme="obsidian-emerald"] {
+  --bg: #050a08;
+  --bg-ambient: radial-gradient(760px 380px at 10% 0%, rgba(16, 185, 129, 0.22), transparent 60%),
+                radial-gradient(600px 320px at 94% 12%, rgba(212, 255, 36, 0.14), transparent 58%);
+  --surface: rgba(12, 21, 18, 0.86);
+  --surface-solid: #0c1512;
+  --surface-2: rgba(16, 185, 129, 0.14);
+  --glass-blur: 16px;
+  --border: rgba(16, 185, 129, 0.28);
+  --border-strong: rgba(16, 185, 129, 0.56);
+  --text: #ecfdf5;
+  --text-muted: #8fa9a0;
+  --accent: #d4ff24;
+  --accent-hover: #e4ff6b;
+  --accent-fg: #050a08;
+  --accent-soft: rgba(212, 255, 36, 0.16);
+  --accent-2: #10b981;
+  --accent-2-text: #6ee7b7;
+  --accent-2-soft: rgba(16, 185, 129, 0.2);
+  --accent-3: #38bdf8;
+  --accent-3-soft: rgba(56, 189, 248, 0.18);
+  --success: #d4ff24;
+  --success-fg: #050a08;
+  --success-soft: rgba(212, 255, 36, 0.16);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.18);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.18);
+  --purple: #6ee7b7;
+  --purple-soft: rgba(16, 185, 129, 0.2);
+  --grad-brand: linear-gradient(135deg, #10b981 0%, #d4ff24 100%);
+  --grad-bar: linear-gradient(90deg, #10b981 0%, #d4ff24 100%);
+  --grad-success: linear-gradient(90deg, #10b981 0%, #d4ff24 100%);
+  --grad-hero: linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, #070e0b 58%, rgba(212, 255, 36, 0.14) 100%);
+  --hero-font: Georgia, "Times New Roman", serif;
+  --hero-style: italic;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 44px rgba(0, 0, 0, 0.68);
+  --radius: 22px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+}
+
+[data-theme="midnight-gold"] {
+  --bg: #05060b;
+  --bg-ambient: radial-gradient(760px 380px at 8% 0%, rgba(245, 158, 11, 0.20), transparent 58%),
+                radial-gradient(660px 360px at 94% 10%, rgba(21, 88, 201, 0.24), transparent 58%);
+  --surface: rgba(14, 17, 29, 0.86);
+  --surface-solid: #0e111d;
+  --surface-2: rgba(245, 158, 11, 0.14);
+  --glass-blur: 16px;
+  --border: rgba(245, 158, 11, 0.28);
+  --border-strong: rgba(245, 158, 11, 0.56);
+  --text: #fafaf9;
+  --text-muted: #9ca3af;
+  --accent: #f59e0b;
+  --accent-hover: #fbbf24;
+  --accent-fg: #05060b;
+  --accent-soft: rgba(245, 158, 11, 0.20);
+  --accent-2: #1558c9;
+  --accent-2-text: #8db9f0;
+  --accent-2-soft: rgba(21, 88, 201, 0.26);
+  --accent-3: #f472b6;
+  --accent-3-soft: rgba(244, 114, 182, 0.18);
+  --success: #4ade80;
+  --success-fg: #052e16;
+  --success-soft: rgba(74, 222, 128, 0.18);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.2);
+  --danger: #fb7185;
+  --danger-soft: rgba(251, 113, 133, 0.2);
+  --purple: #8db9f0;
+  --purple-soft: rgba(21, 88, 201, 0.26);
+  --grad-brand: linear-gradient(135deg, #f59e0b 0%, #1558c9 100%);
+  --grad-bar: linear-gradient(90deg, #1558c9 0%, #f59e0b 100%);
+  --grad-success: linear-gradient(90deg, #22c55e 0%, #4ade80 100%);
+  --grad-hero: linear-gradient(135deg, rgba(245, 158, 11, 0.18) 0%, #090b14 55%, rgba(21, 88, 201, 0.22) 100%);
+  --hero-font: Georgia, "Times New Roman", serif;
+  --hero-style: italic;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.52);
+  --shadow-lg: 0 20px 44px rgba(0, 0, 0, 0.7);
+  --radius: 22px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+}
